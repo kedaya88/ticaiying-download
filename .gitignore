@@ -1,0 +1,6 @@
+node_modules/
+attachments/
+screenshots/
+artifacts/
+*.log
+.DS_Store
